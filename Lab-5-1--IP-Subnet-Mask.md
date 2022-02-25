@@ -1,1 +1,5 @@
-h
+In this lab, we practiced converting decimal numbers to binary. However, it wasn't just any numbers, it was numbers in a single octet. To convert a single octet from an IP address from decimal to binary, it's the simple rule of what can fit into the decimal number. In binary, there are 8 bits, each bit representing a value. From left to right, the values goes from 128, 64, 32, 16, 8, 4, 2, and 1. For example, if you had a decimal number like 14. 14 does not fit into 128, 64, 32, or 16. So it would first start off like this, "0000" and since 8 can fit into 14, you'd put a 1. After, 8 is 4, and 14-8 = 6, 4 fits in, which is another 1. Then, 6-4 is 2, and which 2 fits in perfectly, and that is another 1. So in the end you'd get, 00001110. 
+
+The network and host ID within an IP address is very easy to find. There are 4 octets in an IP address, typically the first 3 octets is the network ID, and the fourth octet would be seen as the host ID. For example, 192.168.2.1, each octet is separated by a dot. The first 3 octets here would be, 192.168.2, and that would be the network ID. And that last octet, the .1 is the host ID.
+
+To create a subnet ID from an IP address, you need bits from the host ID. As the size of one's subnet masks increases, the number of hosts will tend to decrease. Which causes the number of subnets to increase. To create/calculate a subnet, 
