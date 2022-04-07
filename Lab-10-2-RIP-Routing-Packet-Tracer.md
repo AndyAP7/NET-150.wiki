@@ -1,0 +1,1 @@
+In this short lab, we just continued a bit more of RIP routing, and we did filled out a subnet table, and configured a packet tracer file. We entered in the appropriate IPs and Subnet Mask on the interfaces, and to test if we entered them in correctly, we had to ping SalesEastPC to ResearcheEastPC1. Once we established those connections, we configure the routing. You once 
